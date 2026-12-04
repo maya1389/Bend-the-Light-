@@ -24,7 +24,7 @@ The project combines visual lessons, interactive ray diagrams, quizzes, and educ
 
 The goal of Bend the Light is to make physics more interactive and accessible by turning theoretical concepts into visual experiments and engaging activities.
 
-**URl**
+**URL**
 https://types-lens.vercel.app
 
 Learn physics by interacting with light!
